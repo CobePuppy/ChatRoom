@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "lan_chat_room",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "lan_chat_room::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lan_chat_room-Debug-cc67de22d96b2bb940e2.json",
+					"name" : "lan_chat_room",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lan_chat_room_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lan_chat_room_autogen-Debug-6bfa0dde668216edd87b.json",
+					"name" : "lan_chat_room_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lan_chat_room_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lan_chat_room_autogen_timestamp_deps-Debug-21f3898bb768161cc9b2.json",
+					"name" : "lan_chat_room_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/20267/Desktop/ChatRoom/build",
+		"source" : "C:/Users/20267/Desktop/ChatRoom"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

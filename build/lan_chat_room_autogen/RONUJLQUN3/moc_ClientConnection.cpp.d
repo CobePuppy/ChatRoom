@@ -1,5 +1,6 @@
 C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_ClientConnection.cpp: C:/Users/20267/Desktop/ChatRoom/include/server/ClientConnection.h \
   C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/moc_predefs.h \
+  C:/Users/20267/Desktop/ChatRoom/include/common/Message.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/algorithm \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/array \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/atomic \
@@ -38,12 +39,10 @@ C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_Clien
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/locale_classes.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/locale_classes.tcc \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/localefwd.h \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/memory_resource.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/memoryfwd.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/move.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/nested_exception.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/new_allocator.h \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/node_handle.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/ostream_insert.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/parse_numbers.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/postypes.h \
@@ -55,7 +54,6 @@ C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_Clien
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/shared_ptr.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/shared_ptr_atomic.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/shared_ptr_base.h \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/specfun.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/std_abs.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/std_function.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/stl_algo.h \
@@ -83,14 +81,12 @@ C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_Clien
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/stream_iterator.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/streambuf.tcc \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/streambuf_iterator.h \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/string_view.tcc \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/stringfwd.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/uniform_int_dist.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/unique_ptr.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/unordered_map.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/unordered_set.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/uses_allocator.h \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/uses_allocator_args.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/utility.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/vector.tcc \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/bits/version.h \
@@ -102,7 +98,6 @@ C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_Clien
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/clocale \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/cmath \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/compare \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/concepts \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/cstddef \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/cstdint \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/cstdio \
@@ -131,8 +126,6 @@ C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_Clien
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/new \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/numeric \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/optional \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/pstl/execution_defs.h \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/pstl/glue_numeric_defs.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/ratio \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/set \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/stdexcept \
@@ -141,18 +134,6 @@ C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_Clien
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/string \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/string_view \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/system_error \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/bessel_function.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/beta_function.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/ell_integral.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/exp_integral.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/gamma.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/hypergeometric.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/legendre_function.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/modified_bessel_func.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/poly_hermite.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/poly_laguerre.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/riemann_zeta.tcc \
-  D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tr1/special_function_util.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/tuple \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/type_traits \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/include/c++/15.2.0/typeinfo \
@@ -213,6 +194,7 @@ C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/RONUJLQUN3/moc_Clien
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/x86_64-w64-mingw32/include/vadefs.h \
   D:/DevTools/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1/mingw64/x86_64-w64-mingw32/include/wchar.h \
   D:/Qt/6.9.1/mingw_64/include/QtCore/QByteArray \
+  D:/Qt/6.9.1/mingw_64/include/QtCore/QDataStream \
   D:/Qt/6.9.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.9.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.9.1/mingw_64/include/QtCore/q17memory.h \

@@ -26,11 +26,11 @@ if errorlevel 1 goto :server
 
 :server
 echo 正在启动服务器...
-start "聊天室服务器" release\lan_chat_room.exe -s
+start "聊天室服务器" build\lan_chat_room.exe -s
 echo 服务器已启动，按任意键启动客户端...
 pause >nul
 echo 正在启动客户端...
-start "聊天室客户端" release\lan_chat_room.exe
+start "聊天室客户端" build\lan_chat_room.exe
 goto :end
 
 :end

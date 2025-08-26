@@ -8,7 +8,7 @@
             ],
             "defines": [
                 "_DEBUG",
-                "UNICODE", 
+                "UNICODE",
                 "_UNICODE",
                 "WIN32",
                 "MINGW_HAS_SECURE_API=1",
@@ -21,7 +21,8 @@
             "compilerPath": "D:/Qt/Tools/mingw1310_64/bin/g++.exe",
             "cStandard": "c17",
             "cppStandard": "c++11",
-            "intelliSenseMode": "gcc-x64"
+            "intelliSenseMode": "gcc-x64",
+            "configurationProvider": "ms-vscode.cmake-tools"
         }
     ],
     "version": 4

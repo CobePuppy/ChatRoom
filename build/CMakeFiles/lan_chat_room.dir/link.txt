@@ -1,0 +1,3 @@
+D:\DevTools\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\mingw64\bin\cmake.exe -E rm -f CMakeFiles\lan_chat_room.dir/objects.a
+D:\DevTools\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\mingw64\bin\ar.exe qc CMakeFiles\lan_chat_room.dir/objects.a @CMakeFiles\lan_chat_room.dir\objects1.rsp
+D:\DevTools\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\lan_chat_room.dir/objects.a -Wl,--no-whole-archive -o lan_chat_room.exe -Wl,--out-implib,liblan_chat_room.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\lan_chat_room.dir\linkLibs.rsp
