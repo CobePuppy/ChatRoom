@@ -1,0 +1,10 @@
+release/main.o
+release/ChatServer.o
+release/ClientConnection.o
+release/ChatClient.o
+release/MainWindow.o
+release/Message.o
+release/moc_ChatServer.o
+release/moc_ClientConnection.o
+release/moc_ChatClient.o
+release/moc_MainWindow.o

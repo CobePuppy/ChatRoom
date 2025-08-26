@@ -1,0 +1,50 @@
+[
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\lan_chat_room_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\build\\lan_chat_room_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/mocs_compilation.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/lan_chat_room_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\src\\client\\ChatClient.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\src\\client\\ChatClient.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/src/client/ChatClient.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/src/client/ChatClient.cpp.obj"
+},
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\src\\client\\MainWindow.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\src\\client\\MainWindow.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/src/client/MainWindow.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/src/client/MainWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\src\\common\\Message.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\src\\common\\Message.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/src/common/Message.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/src/common/Message.cpp.obj"
+},
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\src\\main_client.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\src\\main_client.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/src/main_client.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/src/main_client.cpp.obj"
+},
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\src\\main_server.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\src\\main_server.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/src/main_server.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/src/main_server.cpp.obj"
+},
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\src\\server\\ChatServer.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\src\\server\\ChatServer.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/src/server/ChatServer.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/src/server/ChatServer.cpp.obj"
+},
+{
+  "directory": "C:/Users/20267/Desktop/ChatRoom/build",
+  "command": "D:\\DevTools\\winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r1\\mingw64\\bin\\c++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/include -IC:/Users/20267/Desktop/ChatRoom/include -isystem D:/Qt/6.9.1/mingw_64/include/QtCore -isystem D:/Qt/6.9.1/mingw_64/include -isystem D:/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.9.1/mingw_64/include/QtNetwork -isystem D:/Qt/6.9.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.9.1/mingw_64/include/QtGui -std=gnu++17 -o CMakeFiles\\lan_chat_room.dir\\src\\server\\ClientConnection.cpp.obj -c C:\\Users\\20267\\Desktop\\ChatRoom\\src\\server\\ClientConnection.cpp",
+  "file": "C:/Users/20267/Desktop/ChatRoom/src/server/ClientConnection.cpp",
+  "output": "C:/Users/20267/Desktop/ChatRoom/build/CMakeFiles/lan_chat_room.dir/src/server/ClientConnection.cpp.obj"
+}
+]

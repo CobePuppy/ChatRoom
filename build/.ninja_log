@@ -1,0 +1,13 @@
+# ninja log v7
+8	2054	7778951951953160	lan_chat_room_autogen/timestamp	764ae4bf29d1b5e7
+8	2054	7778951951953160	lan_chat_room_autogen/mocs_compilation.cpp	764ae4bf29d1b5e7
+8	2054	7778951951953160	C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/timestamp	764ae4bf29d1b5e7
+8	2054	7778951951953160	C:/Users/20267/Desktop/ChatRoom/build/lan_chat_room_autogen/mocs_compilation.cpp	764ae4bf29d1b5e7
+2232	4202	7778951956244203	CMakeFiles/lan_chat_room.dir/src/client/ChatClient.cpp.obj	710b35278c0df889
+2494	4203	7778951958831751	CMakeFiles/lan_chat_room.dir/src/client/MainWindow.cpp.obj	5da3a21ec743fcc0
+3021	4205	7778951964132818	CMakeFiles/lan_chat_room.dir/src/main_client.cpp.obj	bbd0aeff7d5cce26
+3315	4407	7778951967081936	CMakeFiles/lan_chat_room.dir/src/main_server.cpp.obj	522a7bdf60176143
+3600	4710	7778951969933092	CMakeFiles/lan_chat_room.dir/src/server/ChatServer.cpp.obj	4d73f4661121ed59
+2062	4718	7778951954534418	CMakeFiles/lan_chat_room.dir/lan_chat_room_autogen/mocs_compilation.cpp.obj	1d6a2c704fc8aa1e
+3902	4933	7778951972931409	CMakeFiles/lan_chat_room.dir/src/server/ClientConnection.cpp.obj	d9952918303816fc
+2749	5247	7778951961381432	CMakeFiles/lan_chat_room.dir/src/common/Message.cpp.obj	d35af81db0d22a06

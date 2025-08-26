@@ -1,0 +1,10 @@
+debug/main.o
+debug/ChatServer.o
+debug/ClientConnection.o
+debug/ChatClient.o
+debug/MainWindow.o
+debug/Message.o
+debug/moc_ChatServer.o
+debug/moc_ClientConnection.o
+debug/moc_ChatClient.o
+debug/moc_MainWindow.o
